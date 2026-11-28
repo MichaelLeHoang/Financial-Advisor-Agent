@@ -22,7 +22,7 @@ const rootFontClasses = `${geist.variable} ${hankenGrotesk.variable} ${inter.var
 
 export const metadata: Metadata = {
   title: {
-    default: "Quanfora — AI Financial Research Workspace",
+    default: "Quanfora",
     template: "%s | Quanfora",
   },
   description: "Research markets, evaluate portfolio risk, and document investment decisions in one AI-assisted workspace.",
